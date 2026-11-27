@@ -9252,11 +9252,11 @@ translate it strings:
 
     # game/script-a2-shizune.rpy:1321
     old "I'll help you carry it."
-    new "Ti aiuterò a portarla.", {"background":Frame("vfx/cardboard.jpg",0,0, tile=True)}
+    new "Ti aiuterò a portarla."
 
     # game/script-a2-shizune.rpy:1328
     old "I'll help you carry it.\n ___________________\n\nBut, it's a game! The first one to stumble loses, and the loser has to carry it the rest of the way by themselves."
-    new "Ti aiuterò a portarla.\n ___________________\n\nPerò è un gioco! Il primo a inciampare perde, e il perdente la deve portare in giro da solo per il resto della strada.", {"background":Frame("vfx/cardboard.jpg",0,0, tile=True)}
+    new "Ti aiuterò a portarla.\n ___________________\n\nPerò è un gioco! Il primo a inciampare perde, e il perdente la deve portare in giro da solo per il resto della strada."
 
 # TODO: Translation updated at 2026-02-24 23:28
 
