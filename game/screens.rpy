@@ -286,9 +286,10 @@ screen prefs():
                 style_prefix "check"
 
                 if not nsfw_installed():
-                    textbutton _("Disable adult content") sensitive False action NullAction()
-                    text _("Requires the 18+ content patch")
-                    if not renpy.emscripten:
+                    # Mobile and web builds have a different way of handling this setting.
+                    if not (renpy.android or renpy.ios):
+                        textbutton _("Disable adult content") sensitive False action NullAction()
+                        text _("Requires the 18+ content patch")
                         textbutton _("Scanning for adult patch...") action [Function(nsfw_remount), Function(nsfw_prepare_scripts), Function(renpy.restart_interaction)]
                 elif renpy.emscripten:
                     if persistent.hdisabled:
